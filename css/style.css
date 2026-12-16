@@ -102,6 +102,7 @@ main {
   color: var(--muted);
   text-align: center;
 }
+.foot a { display: block; width: fit-content; margin: 0 auto; padding: 12px; color: inherit; text-underline-offset: 3px; }
 
 h1, h2, h3 { font-family: var(--display); margin: 0; }
 

@@ -97,7 +97,7 @@
     document.documentElement.lang = lang;
     document.title = t('brand');
     document.querySelector('.brand span').textContent = t('brand');
-    document.querySelector('.foot').textContent = t('foot');
+    document.querySelector('.foot').replaceChildren(t('foot'), h('a', { href: 'https://denyspiven.github.io/Side-Projects/' }, t('more')));
     const slot = document.getElementById('lang');
     slot.setAttribute('aria-label', t('langLabel'));
     slot.replaceChildren(...[['uk', 'UA'], ['en', 'EN']].map(([code, label]) =>
